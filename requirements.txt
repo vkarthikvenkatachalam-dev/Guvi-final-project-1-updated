@@ -1,0 +1,7 @@
+playwright
+pytest
+selenium
+pytest-playwright
+pytest-html
+
+
